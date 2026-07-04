@@ -1,0 +1,26 @@
+# Maven
+target/
+*.class
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ
+.idea/
+*.iml
+
+# Credenziali — MAI su GitHub
+.env
+*.env
+application-prod.properties
+
+# Log
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
